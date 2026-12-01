@@ -46,7 +46,7 @@ Each priced economic action follows a four-step natural-language pipeline:
 </div>
 
 ## 🔥 News
-***
+
 | Item | Details |
 |---|---|
 | **Current Version** | `v0.0.1` |
